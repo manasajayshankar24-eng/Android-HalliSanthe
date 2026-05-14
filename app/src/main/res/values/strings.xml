@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Halli-Santhe</string>
+    <string name="search_hint">Search products...</string>
+    <string name="empty_state_title">No Products Yet!</string>
+    <string name="contact_seller">Contact Seller</string>
+    <string name="upload_photo">Upload Photo</string>
+    <string name="submit">Submit Product</string>
+</resources>

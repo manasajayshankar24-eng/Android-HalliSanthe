@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="saffron">#FF6F00</color>
+    <color name="turmeric">#FFC107</color>
+    <color name="earthy_green">#2E7D32</color>
+    <color name="deep_red">#B71C1C</color>
+    <color name="white">#FFFFFF</color>
+    <color name="light_bg">#FFF8E1</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_dark">#212121</color>
+    <color name="text_gray">#757575</color>
+    <color name="statusBar">#E65100</color>
+</resources>

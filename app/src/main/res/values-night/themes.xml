@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.HalliSanthe"
+        parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">#FF6F00</item>
+        <item name="colorPrimaryVariant">#E65100</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FFC107</item>
+        <item name="colorOnSecondary">#212121</item>
+        <item name="android:statusBarColor">#E65100</item>
+    </style>
+</resources>

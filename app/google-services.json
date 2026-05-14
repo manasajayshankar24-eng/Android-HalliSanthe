@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "35587122275",
+    "project_id": "hallisanthe-a0eae",
+    "storage_bucket": "hallisanthe-a0eae.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:35587122275:android:c1c3617e5b0096fdf68456",
+        "android_client_info": {
+          "package_name": "com.example.halliSanthe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYbDmXJSJzjc6qkw0sVumCJOpEIlDcuLk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:35587122275:android:6c4a73e268a8908ef68456",
+        "android_client_info": {
+          "package_name": "com.example.hallisanthe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBYbDmXJSJzjc6qkw0sVumCJOpEIlDcuLk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
